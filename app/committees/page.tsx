@@ -312,6 +312,10 @@ const advisoryData: CommitteeRole[] = [
         name: "Mr. Jay Patel",
         affiliation: "RF Antenna Developer, Ericsson, USA",
       },
+      {
+        name: "Mr. Kashyap Jani",
+        affiliation: "Senior Director of Technology, Qualcomm Inc., USA",
+      },
     ],
   },
 ];
