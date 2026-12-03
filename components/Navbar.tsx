@@ -9,13 +9,14 @@ import Logo from "./Logo";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
+  { href: "/committees", label: "Committees" },
   { href: "/call-for-papers", label: "Call for Papers" },
   { href: "/key-dates", label: "Key Dates" },
   { href: "/registration", label: "Registration" },
   { href: "/keynote-plenary", label: "Keynote & Plenary" },
-  { href: "/committees", label: "Committees" },
   { href: "/venue", label: "Venue" },
   { href: "/contact", label: "Contact" },
+  { href: "/sponsorship", label: "Sponsorship" },
 ];
 
 export default function Navbar() {
@@ -50,7 +51,7 @@ export default function Navbar() {
         }`}
       >
         <div className="w-full max-w-[1440px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16 gap-3 lg:gap-4 xl:gap-6">
+          <div className="flex items-center justify-between h-16 gap-2 lg:gap-3 xl:gap-4">
             {/* Logo - protected with flex-shrink-0 so tabs never overlap */}
             <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group flex-shrink-0 z-10">
               <div className="relative h-9 sm:h-10 w-auto flex-shrink-0">
@@ -72,12 +73,12 @@ export default function Navbar() {
             </Link>
 
             {/* Desktop nav - responsive padding & whitespace protection */}
-            <nav className="hidden xl:flex items-center gap-0.5 xl:gap-1 2xl:gap-1.5 flex-shrink-0">
+            <nav className="hidden xl:flex items-center gap-0.5 2xl:gap-1 flex-shrink-0">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`nav-link px-2 xl:px-2.5 2xl:px-3 py-1.5 rounded-md text-xs xl:text-[13px] 2xl:text-sm font-medium transition-colors whitespace-nowrap ${
+                  className={`nav-link px-1.5 xl:px-2 2xl:px-2.5 py-1.5 rounded-md text-xs xl:text-[12px] 2xl:text-sm font-medium transition-colors whitespace-nowrap ${
                     pathname === link.href
                       ? "text-teal-DEFAULT bg-teal-DEFAULT/10 font-bold"
                       : "text-slate-body hover:text-teal-DEFAULT hover:bg-gray-50"
@@ -88,7 +89,7 @@ export default function Navbar() {
               ))}
               <Link
                 href="https://app.confconnects.com/conference/nbCZz3fX1pFSgGiOY9NZ/mypapers"
-                className="ml-2 xl:ml-2.5 2xl:ml-3 px-3.5 xl:px-4 py-2 bg-teal-DEFAULT text-white text-xs xl:text-xs 2xl:text-sm font-semibold rounded-full hover:bg-teal-600 transition-all hover:shadow-lg hover:shadow-teal-DEFAULT/30 hover:-translate-y-0.5 whitespace-nowrap flex-shrink-0"
+                className="ml-1.5 2xl:ml-3 px-3 xl:px-3.5 2xl:px-4 py-2 bg-teal-DEFAULT text-white text-xs 2xl:text-sm font-semibold rounded-full hover:bg-teal-600 transition-all hover:shadow-lg hover:shadow-teal-DEFAULT/30 hover:-translate-y-0.5 whitespace-nowrap flex-shrink-0"
               >
                 Submit Paper
               </Link>

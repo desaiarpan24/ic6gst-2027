@@ -5,13 +5,14 @@ import Logo from "./Logo";
 const quickLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
+  { href: "/committees", label: "Committees" },
   { href: "/call-for-papers", label: "Call for Papers" },
   { href: "/key-dates", label: "Key Dates" },
   { href: "/registration", label: "Registration" },
   { href: "/keynote-plenary", label: "Keynote & Plenary Talks" },
-  { href: "/committees", label: "Committees" },
   { href: "/venue", label: "Venue" },
   { href: "/contact", label: "Contact" },
+  { href: "/sponsorship", label: "Sponsorship" },
 ];
 
 export default function Footer() {
