@@ -59,8 +59,8 @@ const leadershipData: CommitteeRole[] = [
   {
     role: "Steering Committee",
     members: [
+      { name: "Dr. Bhawanisinh Desai", affiliation: "Dean R&D, PDEU, Gandhinagar" },
       { name: "Dr. Shakti Mishra", affiliation: "Dean, SoT, PDEU, Gandhinagar" },
-      { name: "Prof. Bhawanisingh Desai", affiliation: "Dean R&D, PDEU, Gandhinagar" },
       { name: "Dr. Pavan Gurrala", affiliation: "Associate Dean, SoT, PDEU, Gandhinagar" },
     ],
   },
@@ -263,6 +263,18 @@ const advisoryData: CommitteeRole[] = [
         name: "Dr. Dhaval Patel",
         affiliation: "Associate Professor, Ahmedabad University",
       },
+      {
+        name: "Mr. Paul Ilanghovan",
+        affiliation: "Head of Operations, Kaynes Semicon Pvt Ltd, Sanad, Gujarat",
+      },
+      {
+        name: "Dr. Mahesh Abegaonkar",
+        affiliation: "Professor, IIT Delhi",
+      },
+      {
+        name: "Dr. Somak Bhattacharyya",
+        affiliation: "Associate Professor, Indian Institute of Technology (Banaras Hindu University), Varanasi",
+      },
     ],
   },
   {
@@ -315,6 +327,10 @@ const advisoryData: CommitteeRole[] = [
       {
         name: "Mr. Kashyap Jani",
         affiliation: "Senior Director of Technology, Qualcomm Inc., USA",
+      },
+      {
+        name: "Mr. Manan Patel",
+        affiliation: "Principal Software Engineer, Broadcom Inc, USA",
       },
     ],
   },

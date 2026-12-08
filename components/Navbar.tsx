@@ -39,7 +39,10 @@ export default function Navbar() {
       {/* Top info bar */}
       <div className="bg-navy-dark text-teal-accent text-xs py-1.5 px-4 text-center hidden md:block">
         <span className="mr-6">📅 October 2–3, 2027 | PDEU, Gandhinagar, Gujarat, India</span>
-        <span>📧 ic6gst@gmail.com</span>
+        <span className="mr-6">📧 ic6gst@gmail.com</span>
+        <a href="https://www.ic6gst.co.in" target="_blank" rel="noopener noreferrer" className="hover:underline">
+          🌐 https://www.ic6gst.co.in
+        </a>
       </div>
 
       {/* Main navbar */}

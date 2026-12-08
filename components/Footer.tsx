@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, ExternalLink } from "lucide-react";
+import { Mail, MapPin, ExternalLink, Globe } from "lucide-react";
 import Logo from "./Logo";
 
 const quickLinks = [
@@ -79,6 +79,17 @@ export default function Footer() {
               <Mail size={16} className="text-teal-accent flex-shrink-0" />
               <a href="mailto:ic6gst@gmail.com" className="text-gray-400 hover:text-teal-accent transition-colors">
                 ic6gst@gmail.com
+              </a>
+            </li>
+            <li className="flex items-center gap-3">
+              <Globe size={16} className="text-teal-accent flex-shrink-0" />
+              <a
+                href="https://www.ic6gst.co.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-400 hover:text-teal-accent transition-colors"
+              >
+                https://www.ic6gst.co.in
               </a>
             </li>
           </ul>

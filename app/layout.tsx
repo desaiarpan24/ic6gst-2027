@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.ic6gst.co.in"),
   title: {
     default: "IC6GST 2027 | International Conference on Intelligent Computing, 6G and Sustainable Technologies",
     template: "%s | IC6GST 2027",
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
     title: "IC6GST 2027",
     description:
       "International Conference on Intelligent Computing, 6G-and-Beyond Communication and Sustainable Technologies",
-    url: "https://ic6gst2027.pdpu.ac.in",
+    url: "https://www.ic6gst.co.in",
     siteName: "IC6GST 2027",
     locale: "en_IN",
     type: "website",

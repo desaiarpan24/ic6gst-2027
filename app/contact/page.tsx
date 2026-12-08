@@ -7,6 +7,7 @@ import {
   Building2,
   ExternalLink,
   Info,
+  Globe,
 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -97,6 +98,25 @@ export default function ContactPage() {
                       </span>
                     </a>
 
+                    {/* Official Conference Website */}
+                    <a
+                      href="https://www.ic6gst.co.in"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-4 p-3 rounded-2xl bg-white border border-gray-100 hover:border-teal-DEFAULT/40 hover:shadow-sm transition-all group"
+                    >
+                      <span className="w-11 h-11 rounded-xl bg-teal-DEFAULT/10 flex items-center justify-center group-hover:bg-teal-DEFAULT transition-all flex-shrink-0">
+                        <Globe size={18} className="text-teal-DEFAULT group-hover:text-white" />
+                      </span>
+                      <div className="flex-1">
+                        <p className="text-xs text-slate-light font-medium">Official Conference Website</p>
+                        <p className="text-teal-DEFAULT font-bold text-base sm:text-lg">https://www.ic6gst.co.in</p>
+                      </div>
+                      <span className="text-xs font-semibold text-teal-DEFAULT hidden sm:inline-flex items-center gap-1 group-hover:underline pr-2">
+                        Visit Site <ExternalLink size={12} />
+                      </span>
+                    </a>
+
                     {/* Conference Venue Address */}
                     <div className="flex items-start gap-4 p-3 rounded-2xl bg-white border border-gray-100">
                       <span className="w-11 h-11 rounded-xl bg-teal-DEFAULT/10 flex items-center justify-center flex-shrink-0 mt-0.5">
@@ -124,7 +144,19 @@ export default function ContactPage() {
             </div>
 
             {/* Quick Links */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <a
+                href="https://www.ic6gst.co.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-6 rounded-2xl border border-gray-100 hover:border-teal-DEFAULT/30 hover:shadow-md transition-all text-center group bg-white"
+              >
+                <p className="text-3xl mb-2">🌐</p>
+                <p className="font-bold text-navy text-base group-hover:text-teal-DEFAULT transition-colors">
+                  Official Website
+                </p>
+                <p className="text-xs text-slate-light mt-1">https://www.ic6gst.co.in</p>
+              </a>
               <a
                 href="https://app.confconnects.com/conference/nbCZz3fX1pFSgGiOY9NZ/mypapers"
                 target="_blank"
