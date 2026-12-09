@@ -329,8 +329,8 @@ const advisoryData: CommitteeRole[] = [
         affiliation: "Senior Director of Technology, Qualcomm Inc., USA",
       },
       {
-        name: "Mr. Manan Patel",
-        affiliation: "Principal Software Engineer, Broadcom Inc, USA",
+        name: "Manan Vipinchandra Patel",
+        affiliation: "Principal Software Engineer, Software Chip Lead at Broadcom Corp, USA",
       },
     ],
   },
