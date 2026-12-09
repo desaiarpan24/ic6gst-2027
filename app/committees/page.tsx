@@ -504,7 +504,7 @@ export default function CommitteesPage() {
                   ))}
                 </div>
                 <div className="mt-6 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-500 italic text-center">
-                  *Final list will be updated based on the written consent of the experts.
+                  *Consent has been obtained from the experts.
                 </div>
               </TabsContent>
 
