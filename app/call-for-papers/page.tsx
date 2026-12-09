@@ -152,8 +152,8 @@ export default function CallForPapersPage() {
               Call for <span className="gradient-text">Papers</span>
             </h1>
             <p className="text-gray-300 text-xl max-w-3xl mx-auto leading-relaxed">
-              Submit your original, unpublished research to IC6GST 2027. Best Paper
-              Awards will be conferred across all 5 technical tracks.
+              Submit your original research to IC6GST 2027. Best Paper Awards
+              will be conferred across all 5 technical tracks.
             </p>
           </AnimatedSection>
         </div>
