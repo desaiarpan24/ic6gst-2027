@@ -8,6 +8,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import AnimatedSection from "@/components/AnimatedSection";
+import CountdownTimer from "@/components/CountdownTimer";
 import {
   FileText,
   Globe,
@@ -151,10 +152,13 @@ export default function CallForPapersPage() {
             <h1 className="text-5xl sm:text-6xl font-black text-white mb-6">
               Call for <span className="gradient-text">Papers</span>
             </h1>
-            <p className="text-gray-300 text-xl max-w-3xl mx-auto leading-relaxed">
+            <p className="text-gray-300 text-xl max-w-3xl mx-auto leading-relaxed mb-8">
               Submit your original research to IC6GST 2027. Best Paper Awards
               will be conferred across all 5 technical tracks.
             </p>
+            <div className="max-w-xl mx-auto p-6 sm:p-7 rounded-3xl bg-white/5 border border-teal-DEFAULT/30 backdrop-blur glow-teal shadow-2xl">
+              <CountdownTimer dark label="Full Paper Submission Deadline" />
+            </div>
           </AnimatedSection>
         </div>
       </section>

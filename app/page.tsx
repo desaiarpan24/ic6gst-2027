@@ -311,11 +311,12 @@ export default function HomePage() {
             </div>
           </AnimatedSection>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
             {[
               {
                 label: "Paper Submission",
                 date: "May 15, 2027",
+                desc: "Submit your full manuscript (11:59 PM IST) via ConfConnects.",
                 icon: "📄",
                 status: "Deadline",
                 highlight: true,
@@ -323,43 +324,49 @@ export default function HomePage() {
               {
                 label: "Acceptance Notification",
                 date: "June 30, 2027",
+                desc: "Review results and acceptance decisions sent to authors.",
                 icon: "✉️",
                 status: "Upcoming",
               },
               {
                 label: "Camera-Ready & Early Bird",
                 date: "July 31, 2027",
+                desc: "Final IEEE PDF eXpress upload, eCF, and early registration.",
                 icon: "🏆",
                 status: "Upcoming",
               },
               {
                 label: "Conference Days",
-                date: "Oct 2–3, 2027",
+                date: "October 2–3, 2027",
+                desc: "In-person sessions, keynotes, and workshops at PDEU.",
                 icon: "🎉",
                 status: "Main Event",
               },
             ].map((milestone, i) => (
               <AnimatedSection key={milestone.label} delay={i * 0.1}>
                 <div
-                  className={`p-5 rounded-2xl border text-center transition-all h-full ${
+                  className={`p-7 sm:p-8 rounded-3xl border text-center transition-all duration-300 h-full flex flex-col items-center justify-center hover:-translate-y-1 hover:shadow-xl ${
                     milestone.highlight
-                      ? "bg-teal-DEFAULT/15 border-teal-DEFAULT/50 shadow-lg shadow-teal-DEFAULT/10"
-                      : "bg-white/5 border-white/10"
+                      ? "bg-teal-DEFAULT/15 border-teal-DEFAULT/50 shadow-lg shadow-teal-DEFAULT/15"
+                      : "bg-white/5 border-white/15 hover:border-teal-DEFAULT/40"
                   }`}
                 >
-                  <div className="text-2xl mb-2">{milestone.icon}</div>
+                  <div className="text-4xl sm:text-5xl mb-3">{milestone.icon}</div>
                   <span
-                    className={`inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider mb-2 ${
+                    className={`inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3 ${
                       milestone.highlight
                         ? "bg-red-500/20 text-red-300 border border-red-500/40"
-                        : "bg-teal-DEFAULT/20 text-teal-accent"
+                        : "bg-teal-DEFAULT/20 text-teal-accent border border-teal-DEFAULT/30"
                     }`}
                   >
                     {milestone.status}
                   </span>
-                  <p className="text-white font-bold text-sm">{milestone.label}</p>
-                  <p className="text-teal-accent font-semibold text-xs mt-1">
+                  <h3 className="text-white font-black text-lg sm:text-xl">{milestone.label}</h3>
+                  <p className="text-teal-accent font-extrabold text-base sm:text-lg mt-1.5">
                     {milestone.date}
+                  </p>
+                  <p className="text-gray-300 text-xs sm:text-sm mt-2 max-w-xs leading-relaxed">
+                    {milestone.desc}
                   </p>
                 </div>
               </AnimatedSection>

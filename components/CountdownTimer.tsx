@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { Calendar } from "lucide-react";
 
 interface TimeLeft {
   days: number;
@@ -22,27 +23,43 @@ function calculateTimeLeft(targetDate: Date): TimeLeft {
   };
 }
 
+function formatDateIST(date: Date): string {
+  return new Intl.DateTimeFormat("en-US", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "Asia/Kolkata",
+  }).format(date);
+}
+
 interface CountdownTimerProps {
   targetDate?: Date;
   label?: string;
   dark?: boolean;
+  dateLabel?: string;
 }
 
+const DEFAULT_TARGET_DATE = new Date("2027-05-15T23:59:00+05:30");
+
 export default function CountdownTimer({
-  targetDate = new Date("2027-05-15T23:59:00+05:30"),
+  targetDate = DEFAULT_TARGET_DATE,
   label = "Full Paper Submission Deadline",
   dark = false,
+  dateLabel,
 }: CountdownTimerProps) {
-  const [timeLeft, setTimeLeft] = useState<TimeLeft>(() => calculateTimeLeft(targetDate));
-  const [mounted, setMounted] = useState(false);
+  const [timeLeft, setTimeLeft] = useState<TimeLeft>(() =>
+    calculateTimeLeft(targetDate)
+  );
 
   useEffect(() => {
-    setMounted(true);
+    setTimeLeft(calculateTimeLeft(targetDate));
     const timer = setInterval(() => {
       setTimeLeft(calculateTimeLeft(targetDate));
     }, 1000);
     return () => clearInterval(timer);
   }, [targetDate]);
+
+  const formattedDate = dateLabel ?? `${formatDateIST(targetDate)}, 11:59 PM IST`;
 
   const units = [
     { label: "Days", value: timeLeft.days },
@@ -66,6 +83,7 @@ export default function CountdownTimer({
         {units.map((unit) => (
           <div key={unit.label} className="flex flex-col items-center">
             <div
+              suppressHydrationWarning
               className={`w-full aspect-square max-w-[4.25rem] max-h-[4.25rem] rounded-xl sm:rounded-2xl flex items-center justify-center text-xl sm:text-2xl md:text-3xl font-black tabular-nums transition-all ${
                 dark
                   ? "bg-white/10 text-white border border-white/20 shadow-inner"
@@ -85,13 +103,17 @@ export default function CountdownTimer({
         ))}
       </div>
 
-      <p
-        className={`mt-4 text-xs ${
-          dark ? "text-gray-400" : "text-slate-light"
+      {/* Prominent Deadline Date below the dynamic counter */}
+      <div
+        className={`mt-5 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-full border text-xs sm:text-sm font-bold ${
+          dark
+            ? "bg-teal-DEFAULT/15 border-teal-DEFAULT/40 text-teal-accent"
+            : "bg-teal-DEFAULT/10 border-teal-DEFAULT/30 text-navy"
         }`}
       >
-        Deadline: May 15, 2027, 11:59 PM IST
-      </p>
+        <Calendar size={14} className="flex-shrink-0" />
+        <span>Last Date: {formattedDate}</span>
+      </div>
     </div>
   );
 }
