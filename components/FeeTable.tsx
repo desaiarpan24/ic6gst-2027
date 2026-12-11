@@ -99,15 +99,15 @@ export default function FeeTable({ activeCurrency }: FeeTableProps = {}) {
                 <span className="block text-[10px] sm:text-xs font-normal text-slate-300 leading-tight">excl. GST • by 31 Jul</span>
               </th>
               <th className={`text-right px-2 sm:px-3 md:px-4 py-3.5 font-semibold w-[15.5%] transition-colors ${activeCurrency === "INR" ? "bg-slate-800 text-teal-300" : ""}`}>
-                <span>Final (INR)</span>
+                <span>Normal (INR)</span>
                 <span className="block text-[10px] sm:text-xs font-normal text-slate-300 leading-tight">1–25 Aug (+10%) • excl. GST</span>
               </th>
               <th className={`text-right px-2 sm:px-3 md:px-4 py-3.5 font-semibold w-[15%] transition-colors ${activeCurrency === "USD" ? "bg-slate-800 text-teal-300" : ""}`}>
-                <span>USD Early</span>
+                <span>Early Bird (USD)</span>
                 <span className="block text-[10px] sm:text-xs font-normal text-slate-300 leading-tight">Foreign • by 31 Jul</span>
               </th>
               <th className={`text-right px-2 sm:px-3 md:px-4 py-3.5 font-semibold w-[15%] transition-colors ${activeCurrency === "USD" ? "bg-slate-800 text-teal-300" : ""}`}>
-                <span>USD Final</span>
+                <span>Normal (USD)</span>
                 <span className="block text-[10px] sm:text-xs font-normal text-slate-300 leading-tight">Foreign • 1–25 Aug</span>
               </th>
             </tr>
