@@ -10,6 +10,7 @@ import {
   MapPin,
   Radio,
   Car,
+  Leaf,
   Calendar,
   ArrowRight,
   BookOpen,
@@ -20,7 +21,7 @@ import {
 export const metadata: Metadata = {
   title: "Keynote & Plenary Talks | IC6GST 2027",
   description:
-    "Distinguished Keynote and Plenary Speakers at IC6GST 2027 — Dr. R. David Koilpillai (IIT Madras) and Dr. Dhaval Patel (Ahmedabad University).",
+    "Distinguished Keynote and Plenary Speakers at IC6GST 2027 — Dr. R. David Koilpillai (IIT Madras), Dr. Dhaval Patel (Ahmedabad University), and Dr. Animesh Ghosh (UN Women, India Country Office).",
 };
 
 interface Speaker {
@@ -36,6 +37,7 @@ interface Speaker {
   image: string;
   talkTitle: string;
   talkCategory: string;
+  categoryIcon?: "radio" | "car" | "leaf";
   abstract: string;
   highlights: string[];
 }
@@ -83,6 +85,30 @@ const speakers: Speaker[] = [
       "Intelligent Transportation Systems (ITS) and real-time cooperative vehicular intelligence.",
       "Smart urban mobility deployments and low-latency infrastructure in modern smart cities.",
       "Contributions to India's Bharat 6G Vision for safe, sustainable, and connected transit systems.",
+    ],
+  },
+  {
+    id: "dr-animesh-ghosh",
+    name: "Dr. Animesh Ghosh",
+    type: "Plenary",
+    roleBadge: "Plenary Speaker",
+    badgeColor: "bg-gradient-to-r from-teal-500 to-cyan-600 text-white",
+    designation: "Programme Analyst",
+    department: "Gender Responsive Budgeting Unit",
+    institution: "UN Women, India Country Office",
+    location: "India",
+    image: "/images/speakers/dr-animesh-ghosh.jpg",
+    talkTitle:
+      "Financing an Inclusive Green Transition: Gender Responsive Budgeting in Clean Energy and Circular Economy",
+    talkCategory: "Clean Energy, Circular Economy & Sustainable Finance",
+    categoryIcon: "leaf",
+    abstract:
+      "A plenary address examining how gender responsive budgeting (GRB) frameworks can mobilize equitable public and institutional financing for India's clean energy shift and circular economy initiatives, ensuring sustainable technological transitions remain socially inclusive.",
+    highlights: [
+      "Integrating Gender Responsive Budgeting into clean energy and climate finance mechanisms.",
+      "Advancing equitable participation and benefits within circular economy value chains.",
+      "Policy and fiscal alignment strategies for an inclusive green transition.",
+      "Connecting sustainable technology deployment with UN Women development frameworks.",
     ],
   },
 ];
@@ -202,7 +228,7 @@ export default function KeynotePlenaryPage() {
                       {/* Category Pill */}
                       <div className="flex items-center gap-2 mb-3">
                         <span className="px-3 py-1 rounded-full bg-teal-DEFAULT/10 text-teal-DEFAULT text-xs font-bold uppercase tracking-wider border border-teal-DEFAULT/30 flex items-center gap-1.5">
-                          {speaker.type === "Keynote" ? <Radio size={13} /> : <Car size={13} />}
+                          {speaker.type === "Keynote" ? <Radio size={13} /> : speaker.categoryIcon === "leaf" ? <Leaf size={13} /> : <Car size={13} />}
                           {speaker.talkCategory}
                         </span>
                         <span className="text-xs text-slate-light font-medium">Official Conference Talk</span>
