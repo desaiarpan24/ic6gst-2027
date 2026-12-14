@@ -17,7 +17,7 @@ const sponsorTiers = [
     bg: "bg-purple-900/30",
     border: "border-purple-700/50",
     perks:
-      "₹2,00,000 — Prime keynote presentation, prominent logo across all conference materials & backdrop, 5 complimentary registrations, prime exhibition booth.",
+      "₹5,00,000 — Prime keynote presentation, prominent logo across all conference materials & backdrop, 5 complimentary registrations, prime exhibition booth.",
   },
   {
     tier: "6G Session Partner",

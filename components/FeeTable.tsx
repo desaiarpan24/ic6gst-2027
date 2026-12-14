@@ -162,9 +162,6 @@ export default function FeeTable({ activeCurrency }: FeeTableProps = {}) {
             Registration fees are exclusive of GST (18% GST applicable as per Government of India norms). USD fees apply to authors and participants from outside India.
           </li>
           <li>
-            IEEE members receive at least 15% discount. IEEE Gujarat Section members receive an additional 5% discount on the IEEE member rate (valid membership number required).
-          </li>
-          <li>
             Early bird registration closes on 31 July 2027. Registrations from 1 to 25 August 2027 carry a 10% surcharge.
           </li>
           <li>
