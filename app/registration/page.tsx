@@ -123,7 +123,7 @@ export default function RegistrationPage() {
           <AnimatedSection delay={0.1}>
             <div className="mt-6">
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 flex items-center justify-between flex-wrap gap-2">
-                <span><strong>Page Limit:</strong> Maximum 5 pages in IEEE format (no extra pages allowed).</span>
+                <span><strong>Page Limit:</strong> Maximum 6 pages in IEEE format (no extra pages allowed).</span>
                 <span><strong>Invoices:</strong> Official GST invoices are issued by PDEU Accounts.</span>
               </div>
             </div>
@@ -158,7 +158,7 @@ export default function RegistrationPage() {
                     "At least one author per accepted paper must register at full author rate.",
                     "Authors can present at most 2 papers per registration.",
                     "Students can present only 1 paper per registration.",
-                    "Strictly maximum 5 pages per paper in IEEE format; no extra pages are allowed.",
+                    "Strictly maximum 6 pages per paper in IEEE format; no extra pages are allowed.",
                     "Payment via online payment gateway and/or bank transfer to the official PDEU account (details from PDEU Accounts).",
                     "Official GST invoices are issued by Pandit Deendayal Energy University (PDEU).",
                   ].map((note, i) => (

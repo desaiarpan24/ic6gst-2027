@@ -187,7 +187,7 @@ export default function CallForPapersPage() {
               },
               {
                 title: "Page Limit",
-                desc: "Papers must be written in English in the IEEE two-column conference format, with a maximum of 5 pages including figures, tables and references. No extra pages are allowed.",
+                desc: "Papers must be written in English in the IEEE two-column conference format, with a maximum of 6 pages including figures, tables and references. No extra pages are allowed.",
                 emoji: "📄",
               },
               {
