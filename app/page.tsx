@@ -111,7 +111,7 @@ export default function HomePage() {
       </section>
 
       {/* HERO */}
-      <section className="relative min-h-[88vh] flex items-center bg-navy-dark overflow-hidden">
+      <section className="relative bg-navy-dark overflow-hidden">
         {/* Background image */}
         <div
           className="absolute inset-0 opacity-20"
@@ -126,7 +126,7 @@ export default function HomePage() {
         {/* Gradient overlay */}
         <div className="absolute inset-0 bg-gradient-to-b from-navy-dark/60 via-navy-dark/40 to-navy-dark" />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-7 pb-12 sm:pt-9 sm:pb-14 lg:pt-10 lg:pb-16 w-full">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Content */}
             <div className="lg:col-span-7 xl:col-span-7">
