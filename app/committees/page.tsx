@@ -189,6 +189,11 @@ const tpcData: CommitteeRole[] = [
         affiliation:
           "Head & Assistant Professor, Department of ECE, IIIT Nagpur",
       },
+      {
+        name: "Dr. Gaurav Sharma",
+        affiliation:
+          "Assistant Professor, Military College of Telecommunication Engineering (MCTE), Mhow, Ministry of Defence, Government of India",
+      },
     ],
   },
   {
